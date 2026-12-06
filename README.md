@@ -31,6 +31,7 @@
 1. [Mach-O diff](https://github.com/samdmarshall/machodiff) - Mach-o diffing tool.
 1. [Mac4n6](https://github.com/pstirparo/mac4n6) - A collection of macOS and iOS forensic artifacts.
 1. [XGuardian scanner](https://github.com/openscanner/XGuardian) - Security Scanner for macOS.
+1. [OSV Supply Chain Vulnerabilities MCP](https://github.com/theluckystrike/osv-supply-chain-vulnerabilities-mcp) - Free zero-key MCP server for querying Open Source Vulnerabilities across packages and dependencies.
 1. [Crashwalk](https://github.com/bnagy/crashwalk) - Bucket and triage on-disk crashes
 1. [PassiveFuzzFrameworks](https://github.com/SilverMoonSecurity/PassiveFuzzFrameworkOSX)
 1. [osquery](https://github.com/facebook/osquery) - Cross-platform tool for data collection and forensic analysis.
