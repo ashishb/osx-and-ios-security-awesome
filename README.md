@@ -90,6 +90,7 @@ A collection of iOS security-related resources
 1. [iPhone Data Manager](https://iphonedatamanager.com) - Native macOS tool for read-only iOS backup inspection, backup diffing, SHA-256 verified WhatsApp/SMS transcript extraction, crash report analysis, live system log streaming, and consent-based network capture. No free version.
 1. [rasp](https://github.com/Ostorlab/rasp) - Open-source RASP runtime that protects a built IPA without source changes: jailbreak, debugger, Frida and hook, simulator and app-virtualizer checks
 1. [IPA-Decrypt](https://github.com/Re13orn/IPA-Decrypt) - Graphical App Store and TestFlight IPA downloader and FairPlay decryptor for macOS and iOS. Downloads the store package and decrypts it against the matching license, and can recover a FairPlay model on a supported Apple Silicon Mac without a jailbroken device
+1. [Podfreeze](https://github.com/ntoledo319/podfreeze) - Open-source CLI and offline browser scanner that audits Podfile.lock SPEC REPOS entries to identify CocoaPods dependencies pinned to read-only trunk that can no longer receive CVE security patches after the December 2026 trunk freeze
 1. ~~[AppCritique](https://appcritique.boozallen.com) - iOS App Security Assessment Tool~~
 1. ~~[Needle](https://github.com/mwrlabs/needle) - iOS App Pentesting Tool.~~ Abandoned in 2025. The devs recommend using [objection](https://github.com/sensepost/objection) instead
 
