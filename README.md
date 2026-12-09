@@ -94,6 +94,10 @@ A collection of iOS security-related resources
 1. ~~[AppCritique](https://appcritique.boozallen.com) - iOS App Security Assessment Tool~~
 1. ~~[Needle](https://github.com/mwrlabs/needle) - iOS App Pentesting Tool.~~ Abandoned in 2025. The devs recommend using [objection](https://github.com/sensepost/objection) instead
 
+### Learning Resources
+
+1. [8kSec Mobile Security Roadmap](https://www.8ksec.io/roadmaps/mobile-security/) - Learning path for iOS/Android security, from app testing to XNU kernel exploitation
+
 ## iOS Jailbreaks
 
 1. [CFW Guide](https://ios.cfw.guide) - A complete iOS jailbreaking guide, from stock to jailbroken.
