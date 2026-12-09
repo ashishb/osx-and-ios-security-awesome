@@ -16,6 +16,7 @@
    - [iOS Jailbreaks](#ios-jailbreaks)
       - [Other Awesome Lists](#other-awesome-lists)
    - [License](#license)
+- [FORED.ID Security & SEO Audit](https://fored.id/audit) - Instant 17-point automated web/API security headers, TLS, CSP, CORS & SEO scanner with actionable Nginx/Caddy/Cloudflare fixes and x402 MCP security tooling ([x402.fored.id](https://x402.fored.id)).
 
 ## macOS Security
 
