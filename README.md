@@ -97,6 +97,7 @@ A collection of iOS security-related resources
 ### Learning Resources
 
 1. [8kSec Mobile Security Roadmap](https://www.8ksec.io/roadmaps/mobile-security/) - Learning path for iOS/Android security, from app testing to XNU kernel exploitation
+1. [Swift Security Expert](https://github.com/ivan-magda/swift-security-skill) - AI agent skill for Keychain, biometrics, CryptoKit and Secure Enclave on Apple platforms
 
 ## iOS Jailbreaks
 
