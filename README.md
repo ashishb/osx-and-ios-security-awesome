@@ -59,6 +59,8 @@
 1. [Wardlume](https://wardlume.github.io) - Locks the keyboard, mouse, and trackpad at the event-tap level while the screen stays visible. Sandboxed with no network entitlement; unlocks with Touch ID or Apple Watch.
 1. [MacOSCleaner](https://github.com/AlexTkDev/MacOSCleaner) - Free Apple Silicon app with a Privacy Inspector (TCC permissions viewer and reset, active network connections, browser extension permission risks) and a code-signature check for launch agents and login items. Source-available (GPLv3 + Commons Clause).
 1. [SecretBar](https://github.com/secretbar/secretbar) - Command line tool and menu bar app that stores secrets in the Secure Enclave, reads them with Touch ID and injects them into one process environment.
+1. [Kage](https://gitlab.com/YKupriyanov/Kage) - Native C/Objective-C macOS menu bar network stealth and telemetry shield featuring TLS SNI fragmentation, autonomous CDN VIP failover, DNS-over-TLS sinkholing across 9 threat feeds, live C2 process freezing, and LaunchAgents/LaunchDaemons stealer watchdog (`GPLv3`).
+1. [Hostwatch](https://github.com/everythings-gonna-be-alright/Hostwatch) - Behavior-based intrusion detection. Learns what's normal on the Mac, links process, file and network events into a story, and can block unknown connections. Source-available (PolyForm Shield).
 1. [Wardlatch](https://github.com/deimos-hq/wardlatch) - Read-only CLI that checks a Mac (or Linux machine) for runtimes that still trust revoked or leaked CA keys, known-vulnerable versions, swapped binaries and poisoned packages. Runs locally, sends no telemetry, changes nothing. Apache-2.0.
 1. ~~[MIDAS](https://github.com/etsy/MIDAS) - macOS Intrusion Detection Analysis System.~~ Abandoned.
 1. ~~[Mana Security](https://github.com/manasecurity/mana-security-app) - Vulnerability Management app for individuals. It helps to keep macOS and installed applications updated.~~ Looks abandoned.
@@ -88,8 +90,15 @@ A collection of iOS security-related resources
 1. [lazyios](https://github.com/Manuel-1312/lazyios) - Terminal UI that captures an iPhone's traffic over USB and maps each connection to its app, domain and tracker company, plus a basic device check (passcode, Developer Mode, profiles). No jailbreak
 1. [iPhone Data Manager](https://iphonedatamanager.com) - Native macOS tool for read-only iOS backup inspection, backup diffing, SHA-256 verified WhatsApp/SMS transcript extraction, crash report analysis, live system log streaming, and consent-based network capture. No free version.
 1. [rasp](https://github.com/Ostorlab/rasp) - Open-source RASP runtime that protects a built IPA without source changes: jailbreak, debugger, Frida and hook, simulator and app-virtualizer checks
+1. [IPA-Decrypt](https://github.com/Re13orn/IPA-Decrypt) - Graphical App Store and TestFlight IPA downloader and FairPlay decryptor for macOS and iOS. Downloads the store package and decrypts it against the matching license, and can recover a FairPlay model on a supported Apple Silicon Mac without a jailbroken device
+1. [Podfreeze](https://github.com/ntoledo319/podfreeze) - Open-source CLI and offline browser scanner that audits Podfile.lock SPEC REPOS entries to identify CocoaPods dependencies pinned to read-only trunk that can no longer receive CVE security patches after the December 2026 trunk freeze
 1. ~~[AppCritique](https://appcritique.boozallen.com) - iOS App Security Assessment Tool~~
 1. ~~[Needle](https://github.com/mwrlabs/needle) - iOS App Pentesting Tool.~~ Abandoned in 2025. The devs recommend using [objection](https://github.com/sensepost/objection) instead
+
+### Learning Resources
+
+1. [8kSec Mobile Security Roadmap](https://www.8ksec.io/roadmaps/mobile-security/) - Learning path for iOS/Android security, from app testing to XNU kernel exploitation
+1. [Swift Security Expert](https://github.com/ivan-magda/swift-security-skill) - AI agent skill for Keychain, biometrics, CryptoKit and Secure Enclave on Apple platforms
 
 ## iOS Jailbreaks
 
