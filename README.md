@@ -61,6 +61,7 @@
 1. [SecretBar](https://github.com/secretbar/secretbar) - Command line tool and menu bar app that stores secrets in the Secure Enclave, reads them with Touch ID and injects them into one process environment.
 1. [Kage](https://gitlab.com/YKupriyanov/Kage) - Native C/Objective-C macOS menu bar network stealth and telemetry shield featuring TLS SNI fragmentation, autonomous CDN VIP failover, DNS-over-TLS sinkholing across 9 threat feeds, live C2 process freezing, and LaunchAgents/LaunchDaemons stealer watchdog (`GPLv3`).
 1. [Hostwatch](https://github.com/everythings-gonna-be-alright/Hostwatch) - Behavior-based intrusion detection. Learns what's normal on the Mac, links process, file and network events into a story, and can block unknown connections. Source-available (PolyForm Shield).
+1. [Wardlatch](https://github.com/deimos-hq/wardlatch) - Read-only CLI that checks a Mac (or Linux machine) for runtimes that still trust revoked or leaked CA keys, known-vulnerable versions, swapped binaries and poisoned packages. Runs locally, sends no telemetry, changes nothing. Apache-2.0.
 1. ~~[MIDAS](https://github.com/etsy/MIDAS) - macOS Intrusion Detection Analysis System.~~ Abandoned.
 1. ~~[Mana Security](https://github.com/manasecurity/mana-security-app) - Vulnerability Management app for individuals. It helps to keep macOS and installed applications updated.~~ Looks abandoned.
 
